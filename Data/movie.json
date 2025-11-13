@@ -1,0 +1,36 @@
+[
+  {
+    "Genre": 2,
+    "MarkAsWatched": false,
+    "Title": "Shutter Island",
+    "Author": "Martin Scorsese",
+    "Year": 2010
+  },
+  {
+    "Genre": 2,
+    "MarkAsWatched": false,
+    "Title": "Killers of the Flower Moon",
+    "Author": "Martin Scorsese",
+    "Year": 2023
+  },
+  {
+    "Genre": 0,
+    "MarkAsWatched": false,
+    "Title": "Kindom Of Heaven",
+    "Author": "Ridley Scott",
+    "Year": 2005
+  {
+    "Genre": 3,
+    "MarkAsWatched": false,
+    "Title": "Annabelle",
+    "Author": "John R. Leonetti",
+    "Year": 2014
+  },
+  {
+    "Genre": 3,
+    "MarkAsWatched": false,
+    "Title": "Annabelle",
+    "Author": "John R. Leonetti",
+    "Year": 2014
+  }
+]
